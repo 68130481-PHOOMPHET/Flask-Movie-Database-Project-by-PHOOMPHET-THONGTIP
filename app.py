@@ -62,9 +62,8 @@ def init_db():
 @app.route('/')
 def index():
     """Home page showing student information"""
-    # TODO: Replace these with your actual information
-    student_name = "Your Full Name"  # ⚠️ IMPORTANT: Replace with your actual name
-    student_id = "Your Student ID"  # ⚠️ IMPORTANT: Replace with your actual student ID
+    student_name = "PHOOMPHET THONGTIP"
+    student_id = "68130481"
     return render_template('index.html', name=student_name, student_id=student_id)
 
 @app.route('/movie')
